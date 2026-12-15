@@ -8685,10 +8685,10 @@ react-app-polyfill@^3.0.0:
     regenerator-runtime "^0.13.9"
     whatwg-fetch "^3.6.2"
 
-react-circular-menu@^2.4.31:
-  version "2.4.31"
-  resolved "https://registry.yarnpkg.com/react-circular-menu/-/react-circular-menu-2.4.31.tgz#9a229d551256138686a4a47835c51adf9b80ea63"
-  integrity sha512-QrI+RMrZ788Sm625cNtfny0ciFV6gYUx2Gpn+CO/3+xpY3dYa3P5BY/h2QK6wZHKD3IP1ccR12NqqiG9teF1VA==
+react-circular-menu@^2.4.33:
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/react-circular-menu/-/react-circular-menu-2.4.33.tgz#6884784a903a4990e56163f3e3812eb014a968a3"
+  integrity sha512-bkf7vk33ePz/1qziUuUpqwOs/8PQ3xu19MzsMkgciV7kfm+Xv3kVttq2KilYMO9g8zbBsMrpWvO+0JLTw1IUlQ==
 
 react-dev-utils@^12.0.1:
   version "12.0.1"
